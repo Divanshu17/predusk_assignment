@@ -1,0 +1,29 @@
+DocFlow Sample Document
+
+Title: Quarterly Report Q1 2026
+Category: Finance
+Author: DocFlow Test Suite
+Date: 2026-04-01
+
+Executive Summary
+
+This is a sample plain-text document used to test the DocFlow async processing pipeline.
+The system will parse this content, extract metadata, generate keywords, and store the
+structured result in PostgreSQL after processing through the Celery worker pipeline.
+
+Key Metrics
+- Documents Processed: 142
+- Success Rate: 98.6%
+- Average Processing Time: 3.2 seconds
+- Failed Jobs (retried): 2
+
+Technology Stack
+- Backend: FastAPI + Python 3.12
+- Queue: Celery + Redis
+- Database: PostgreSQL
+- Frontend: React + TypeScript
+
+Conclusion
+
+The asynchronous workflow ensures documents are processed without blocking the API.
+Progress is streamed live via Server-Sent Events using Redis Pub/Sub under the hood.

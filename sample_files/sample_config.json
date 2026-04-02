@@ -1,0 +1,19 @@
+{
+  "project": "DocFlow",
+  "version": "1.0.0",
+  "description": "Async document processing workflow system",
+  "stack": {
+    "backend": "FastAPI + Python 3.12",
+    "queue": "Celery 5 + Redis 7",
+    "database": "PostgreSQL 16",
+    "frontend": "React 18 + TypeScript"
+  },
+  "features": [
+    "Async document processing",
+    "Redis Pub/Sub progress events",
+    "Server-Sent Events live streaming",
+    "Review and finalize workflow",
+    "JSON and CSV export"
+  ],
+  "sample": true
+}
